@@ -1,0 +1,72 @@
+:root {
+    /* === 1. COLORS === */
+    --color-primary-orange: hsl(26, 100%, 55%);
+    --color-primary-pale-orange: hsl(25, 100%, 94%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-lightbox: hsl(0, 0%, 0%);
+
+    --color-text-very-dark-blue: hsl(220, 13%, 13%);
+    --color-text-dark-grayish-blue: hsl(219, 9%, 45%);
+    --color-text-grayish-blue: hsl(220, 14%, 75%);
+    --color-text-light-grayish-blue: hsl(223, 64%, 98%);
+
+    /* === DARK_COLORS === */
+    --bg-primary: ;
+    --bg-secondary: ;
+    --bg-tertiary: ;
+
+    --text-primary: ;
+    --text-secondary: ;
+    --text-tertiary: ;
+    --text-muted: ;
+
+    --img-brightness: 0.9;
+    --img-contrast: 1.1;
+
+
+    /* === 2. TYPOGRAPHY === */
+    --font-family: 'Kumbh Sans', system-ui, -apple-system, sans-serif;
+    
+    --font-size-xs: 0.75rem;    /* 12px */
+    --font-size-sm: 0.875rem;   /* 14px */
+    --font-size-base: 1rem;     /* 16px */
+    --font-size-md: 1.125rem;   /* 18px */
+    --font-size-lg: 1.25rem;    /* 20px */
+    --font-size-xl: 1.5rem;     /* 24px */
+    --font-size-xxl: 2rem;      /* 32px */
+    --font-size-3xl: 2.5rem;    /* 40px */
+    
+    --font-weight-regular: 400;
+    --font-weight-bold: 700;
+    
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --line-height-loose: 1.8;
+
+
+    /* === 3. SPACING === */
+    --space-0: 0;
+    --space-1: 0.25rem;   /* 4px */
+    --space-2: 0.5rem;    /* 8px */
+    --space-3: 0.75rem;   /* 12px */
+    --space-4: 1rem;      /* 16px */
+    --space-5: 1.5rem;    /* 24px */
+    --space-6: 2rem;      /* 32px */
+    --space-7: 3rem;      /* 48px */
+    --space-8: 4rem;      /* 64px */
+    
+
+    /* === 4. BORDERS === */
+    --border-radius-sm: 0.375rem;  /* 6px */
+    --border-radius-md: 0.5rem;   /* 8px */
+    --border-radius-lg: 1rem;     /* 16px */
+    --border-radius-xl: 1.5rem;   /* 24px */
+    --border-radius-full: 50%;
+    
+    
+    /* === 5. SHADOWS === */
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.12);
+    --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+    --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+    --shadow-xl: 0 20px 25px rgba(0,0,0,0.15);
+}

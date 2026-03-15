@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- meta tags for SEO -->
+  <title>Eccomerce product | Frontend Mentor</title>
+  <meta name="description" content="E-commerce product page for Fall Limited Edition Sneakers. Features an interactive image gallery, shopping cart functionality, and responsive design. Built with HTML, CSS, and JavaScript.">
+  <meta name="keywords" content="e-commerce, product page, sneakers, shopping cart, lightbox gallery, responsive design, frontend mentor, html css javascript">
+  <meta name="author" content="Thought-del">
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- add CSS files -->
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" defer src="js/main.js"></script>
+</head>
+<body>
+  <!-- Overlay for mobile menu -->
+  <div class="overlay" hidden></div>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" hidden>
+    <button type="button" class="toggle-btn" id="close-menu" aria-label="Close menu">
+      <img src="images/icon-close.svg" alt="" aria-hidden="true">
+    </button>
+
+    <nav class="mobile-nav">
+      <ul class="nav-mobile-list">
+        <li><a href="#" class="nav-mobile-link">Collections</a></li>
+        <li><a href="#" class="nav-mobile-link">Men</a></li>
+        <li><a href="#" class="nav-mobile-link">Women</a></li>
+        <li><a href="#" class="nav-mobile-link">About</a></li>
+        <li><a href="#" class="nav-mobile-link">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Cart dropdown -->
+  <div class="cart-dropdown" hidden>
+    <h2>Cart</h2>
+    <hr>
+    <div class="cart-content">
+      <!-- Empty state -->
+      <div class="cart-empty">
+        <p>Your cart is empty.</p>
+      </div>
+      
+      <!-- Filled state (hidden by default) -->
+      <div class="cart-filled" hidden>
+        <div class="cart-item">
+          <div class="cart-item-img">
+            <img src="images/image-product-1-thumbnail.jpg" alt="Fall Limited Edition Sneakers">
+          </div>
+          <div class="cart-item-info">
+            <p class="cart-item-title">Fall Limited Edition Sneakers</p>
+            <div class="cart-item-price">
+              <span class="cart-item-price-single">$125.00</span>
+              <span class="cart-item-multiply">x</span>
+              <span class="cart-item-count">3</span>
+              <span class="cart-item-total">$375.00</span>
+            </div>
+          </div>
+          <button class="cart-item-delete" aria-label="Remove item">
+            <img src="images/icon-delete.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
+        <button class="btn btn-checkout">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="header-container">
+    <div class="header-left">
+      <button type="button" class="toggle-btn" id="open-menu" aria-expanded="false" aria-label="Open menu">
+        <img src="images/icon-menu.svg" alt="" aria-hidden="true">
+      </button>
+
+      <div class="logo">
+        <img src="images/logo.svg" alt="Ecommerce logo">
+      </div>
+
+      <nav class="desktop-nav">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link">Collections</a></li>
+          <li><a href="#" class="nav-link">Men</a></li>
+          <li><a href="#" class="nav-link">Women</a></li>
+          <li><a href="#" class="nav-link">About</a></li>
+          <li><a href="#" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <div class="cart-wrapper">
+        <button type="button" id="cart-btn" aria-expanded="false" aria-label="Shopping cart">
+          <img src="images/icon-cart.svg" alt="" aria-hidden="true">
+          <span class="cart-badge" hidden>3</span>
+        </button>
+      </div>
+      
+      <button type="button" class="profile-btn" aria-label="Profile">
+        <img src="images/image-avatar.png" alt="User avatar">
+      </button>
+    </div>
+  </header>
+
+  <hr class="header-divider">
+
+  <main class="container">
+    <!-- Product Gallery -->
+    <div class="product-gallery">
+      <div class="main-image">
+        <img src="images/image-product-1.jpg" alt="Fall Limited Edition Sneakers - main view" id="main-product-image">
+        
+        <button type="button" class="gallery-btn prev-btn" id="prev-image" aria-label="Previous image">
+          <img src="images/icon-previous.svg" alt="" aria-hidden="true">
+        </button>
+
+        <button type="button" class="gallery-btn next-btn" id="next-image" aria-label="Next image">
+          <img src="images/icon-next.svg" alt="" aria-hidden="true">
+        </button>
+      </div>
+
+      <div class="thumbnail-list">
+        <button class="thumbnail active" data-image="1">
+          <img src="images/image-product-1-thumbnail.jpg" alt="Fall Limited Edition Sneakers - thumbnail 1">
+        </button>
+        <button class="thumbnail" data-image="2">
+          <img src="images/image-product-2-thumbnail.jpg" alt="Fall Limited Edition Sneakers - thumbnail 2">
+        </button>
+        <button class="thumbnail" data-image="3">
+          <img src="images/image-product-3-thumbnail.jpg" alt="Fall Limited Edition Sneakers - thumbnail 3">
+        </button>
+        <button class="thumbnail" data-image="4">
+          <img src="images/image-product-4-thumbnail.jpg" alt="Fall Limited Edition Sneakers - thumbnail 4">
+        </button>
+      </div>
+    </div>
+
+    <!-- Product Info -->
+    <div class="product-info">
+      <span class="product-brand">SNEAKER COMPANY</span>
+      <h1 class="product-title">Fall Limited Edition Sneakers</h1>
+      <p class="product-description">These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.</p>
+
+      <div class="product-price">
+        <div class="price-current">
+          <span class="current-price">$125.00</span>
+          <span class="discount-badge">50%</span>
+        </div>
+        <span class="price-original">$250.00</span>
+      </div>
+
+      <div class="product-actions">
+        <div class="quantity-selector">
+          <button type="button" class="quantity-btn" id="decrease-quantity" aria-label="Decrease quantity">
+            <img src="images/icon-minus.svg" alt="" aria-hidden="true">
+          </button>
+          <span class="quantity" id="product-quantity">0</span>
+          <button type="button" class="quantity-btn" id="increase-quantity" aria-label="Increase quantity">
+            <img src="images/icon-plus.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
+
+        <button type="button" class="btn btn-add-to-cart" id="add-to-cart">
+          <img src="images/icon-cart.svg" alt="" aria-hidden="true">
+          Add to cart
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Lightbox (hidden by default) -->
+  <div class="lightbox" hidden>
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Close lightbox">
+        <img src="images/icon-close.svg" alt="" aria-hidden="true">
+      </button>
+      
+      <div class="lightbox-gallery">
+        <div class="lightbox-main">
+          <img src="images/image-product-1.jpg" alt="" id="lightbox-image">
+          
+          <button class="gallery-btn lightbox-prev" aria-label="Previous image">
+            <img src="images/icon-previous.svg" alt="" aria-hidden="true">
+          </button>
+          
+          <button class="gallery-btn lightbox-next" aria-label="Next image">
+            <img src="images/icon-next.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
+        
+        <div class="lightbox-thumbnails">
+          <button class="thumbnail" data-image="1">
+            <img src="images/image-product-1-thumbnail.jpg" alt="">
+          </button>
+          <button class="thumbnail" data-image="2">
+            <img src="images/image-product-2-thumbnail.jpg" alt="">
+          </button>
+          <button class="thumbnail" data-image="3">
+            <img src="images/image-product-3-thumbnail.jpg" alt="">
+          </button>
+          <button class="thumbnail" data-image="4">
+            <img src="images/image-product-4-thumbnail.jpg" alt="">
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

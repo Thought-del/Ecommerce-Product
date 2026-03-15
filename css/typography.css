@@ -1,0 +1,101 @@
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+    color: var(--color-text-very-dark-blue);
+}
+
+/* Navigation */
+.nav-link,
+.nav-mobile-link {
+    font-weight: var(--font-weight-regular);
+    transition: color 0.2s ease;
+}
+
+.nav-link {
+    font-size: var(--font-size-base);
+}
+
+.nav-mobile-link {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+}
+
+/* Product */
+.product-brand {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-text-dark-grayish-blue);
+}
+
+.product-title {
+    font-size: clamp(1.75rem, 5vw, var(--font-size-3xl));
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+}
+
+.product-description {
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-loose);
+    color: var(--color-text-dark-grayish-blue);
+}
+
+/* Price */
+.current-price {
+    font-size: clamp(1.5rem, 4vw, var(--font-size-xxl));
+    font-weight: var(--font-weight-bold);
+}
+
+.discount-badge {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-white);
+}
+
+.price-original {
+    font-size: var(--font-size-base);
+    color: var(--color-text-grayish-blue);
+    text-decoration: line-through;
+}
+
+/* Quantity */
+.quantity {
+    font-weight: var(--font-weight-bold);
+}
+
+/* Buttons */
+.btn {
+    font-weight: var(--font-weight-bold);
+}
+
+/* Cart */
+.cart-dropdown h2 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+}
+
+.cart-empty p {
+    color: var(--color-text-dark-grayish-blue);
+    font-weight: var(--font-weight-bold);
+    text-align: center;
+}
+
+.cart-item-title,
+.cart-item-price-single,
+.cart-item-multiply,
+.cart-item-count {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-dark-grayish-blue);
+}
+
+.cart-item-price {
+    font-size: var(--font-size-base);
+}
+
+.cart-item-total {
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-very-dark-blue);
+}

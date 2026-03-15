@@ -1,0 +1,34 @@
+:root {
+    /* Backgrounds */
+    --bg-body: var(--color-white);
+    --bg-quantity: var(--color-text-light-grayish-blue);
+    --bg-cart: var(--color-white);
+    --bg-menu: var(--color-white);
+    --bg-thumbnail-active: var(--color-primary-pale-orange);
+    
+    /* Text */
+    --text-primary: var(--color-text-very-dark-blue);
+    --text-secondary: var(--color-text-dark-grayish-blue);
+    --text-muted: var(--color-text-grayish-blue);
+    --text-accent: var(--color-primary-orange);
+    --text-light: var(--color-white);
+    
+    /* Borders */
+    --border-light: var(--color-text-grayish-blue);
+    --border-accent: var(--color-primary-orange);
+    
+    /* Buttons */
+    --btn-primary-bg: var(--color-primary-orange);
+    --btn-primary-text: var(--color-white);
+    --btn-primary-hover: hsla(26, 100%, 55%, 0.7);
+    
+    /* Overlay */
+    --overlay-bg: hsla(0, 0%, 0%, 0.75);
+    
+    /* Product */
+    --discount-bg: var(--color-primary-pale-orange);
+    --discount-text: var(--color-primary-orange);
+    
+    /* Shadows */
+    --shadow-orange: 0 20px 30px -10px hsla(26, 100%, 55%, 0.3);
+}
