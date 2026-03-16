@@ -1,15 +1,142 @@
+/* dark.css - Тёмная тема */
 @media (prefers-color-scheme: dark) {
     :root {
+        /* Основные фоны */
         --bg-body: hsl(0, 0%, 8%);
         --bg-card: hsl(0, 0%, 12%);
-        --bg-quantity: hsl(0, 0%, 20%);
+        --bg-quantity: hsl(0, 0%, 18%);
+        --bg-cart: hsl(0, 0%, 12%);
+        --bg-menu: hsl(0, 0%, 10%);
+        --bg-overlay: hsla(0, 0%, 0%, 0.85);
         
         --text-primary: hsl(0, 0%, 95%);
-        --text-secondary: hsl(0, 0%, 70%);
+        --text-secondary: hsl(0, 0%, 75%);
         --text-muted: hsl(0, 0%, 50%);
+        --text-accent: hsl(26, 100%, 60%);
+        
+        --color-primary-orange: hsl(26, 100%, 60%);
+        --color-primary-pale-orange: hsl(25, 50%, 20%);
         
         --border-light: hsl(0, 0%, 25%);
+        --border-accent: hsl(26, 100%, 60%);
         
-        --overlay-bg: hsla(0, 0%, 0%, 0.9);
+        --btn-primary-bg: hsl(26, 100%, 60%);
+        --btn-primary-text: hsl(0, 0%, 100%);
+        --btn-primary-hover: hsl(26, 80%, 50%);
+        
+        --img-brightness: 0.9;
+        --img-contrast: 1.1;
+        
+        --shadow-orange: 0 20px 30px -10px hsla(26, 100%, 60%, 0.3);
+        --shadow-dark: 0 10px 20px rgba(0, 0, 0, 0.5);
+    }
+    
+    body {
+        background-color: var(--bg-body);
+        color: var(--text-primary);
+    }
+    
+    .header-container {
+        background-color: var(--bg-card);
+    }
+    
+    .desktop-nav .nav-link {
+        color: var(--text-secondary);
+    }
+    
+    .desktop-nav .nav-link:hover {
+        color: var(--text-accent);
+    }
+    
+    .mobile-menu {
+        background-color: var(--bg-menu);
+    }
+    
+    .nav-mobile-link {
+        color: var(--text-primary);
+    }
+    
+    .product-gallery .main-image {
+        filter: brightness(var(--img-brightness)) contrast(var(--img-contrast));
+    }
+    
+    .thumbnail {
+        opacity: 0.8;
+        border-color: transparent;
+    }
+    
+    .thumbnail:hover {
+        opacity: 1;
+    }
+    
+    .thumbnail.active {
+        border-color: var(--border-accent);
+        opacity: 1;
+    }
+    
+    .product-info .product-brand {
+        color: var(--text-accent);
+    }
+    
+    .product-info .product-description {
+        color: var(--text-secondary);
+    }
+    
+    .quantity-selector {
+        background-color: var(--bg-quantity);
+        color: var(--text-primary);
+    }
+    
+    .btn {
+        background-color: var(--btn-primary-bg);
+        color: var(--btn-primary-text);
+        box-shadow: var(--shadow-orange);
+    }
+    
+    .btn:hover {
+        background-color: var(--btn-primary-hover);
+    }
+    
+    .cart-dropdown {
+        background-color: var(--bg-cart);
+        box-shadow: var(--shadow-dark);
+    }
+    
+    .cart-dropdown h2 {
+        color: var(--text-primary);
+    }
+    
+    .cart-empty p {
+        color: var(--text-secondary);
+    }
+    
+    .cart-item-title {
+        color: var(--text-secondary);
+    }
+    
+    .cart-item-total {
+        color: var(--text-primary);
+    }
+    
+    .lightbox {
+        background-color: var(--bg-overlay);
+    }
+    
+    .lightbox-close img {
+        filter: brightness(0) invert(1);
+    }
+    
+    .lightbox-prev,
+    .lightbox-next {
+        background-color: var(--bg-card);
+        box-shadow: var(--shadow-dark);
+    }
+    
+    .price-original {
+        color: var(--text-muted);
+    }
+    
+    hr {
+        border-color: var(--border-light);
     }
 }

@@ -12,7 +12,7 @@
 
 /* Themes */
 @import url('./themes/light.css') (prefers-color-scheme: light);
-/* @import url('./themes/dark.css') (prefers-color-scheme: dark); */
+@import url('./themes/dark.css') (prefers-color-scheme: dark);
 
 /* Responsive */
 @import url('./responsive/desktop.css') (min-width: 64em);
