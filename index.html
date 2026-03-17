@@ -41,8 +41,11 @@
   </div>
 
   <!-- Cart dropdown -->
-  <div class="cart-dropdown" hidden>
-    <h2>Cart</h2>
+  <div class="cart-dropdown"
+        role="region"
+        aria-labelbelledby="cart-heading"
+        hidden >
+    <h2 id="cart-heading">Cart</h2>
     <hr>
     <div class="cart-content">
       <!-- Empty state -->
@@ -161,7 +164,7 @@
           <button type="button" class="quantity-btn" id="decrease-quantity" aria-label="Decrease quantity">
             <img src="images/icon-minus.svg" alt="" aria-hidden="true">
           </button>
-          <span class="quantity" id="product-quantity">0</span>
+          <span class="quantity" id="product-quantity" aria-live="polite">0</span>
           <button type="button" class="quantity-btn" id="increase-quantity" aria-label="Increase quantity">
             <img src="images/icon-plus.svg" alt="" aria-hidden="true">
           </button>
@@ -176,7 +179,12 @@
   </main>
 
   <!-- Lightbox (hidden by default) -->
-  <div class="lightbox" hidden>
+  <div class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      hidden >
+    <h2 id="lightbox-title" class="sr-only">Product gallery</h2>
     <div class="lightbox-content">
       <button class="lightbox-close" aria-label="Close lightbox">
         <img src="images/icon-close.svg" alt="" aria-hidden="true">

@@ -1,15 +1,16 @@
 import { SELECTORS } from './constantins.js';
-import { prevImage, nextImage } from './gallery.js';
 
 function showLightbox() {
     SELECTORS.LIGHTBOX.overlay.hidden = false;
     SELECTORS.LIGHTBOX.lightbox.hidden = false;
+    SELECTORS.LIGHTBOX.closeBtn.focus();
     SELECTORS.LIGHTBOX.lightboxImage.src = SELECTORS.GALLERY.productImage.src;;
 }
 
 function hideLightbox() {
     SELECTORS.LIGHTBOX.overlay.hidden = true;
     SELECTORS.LIGHTBOX.lightbox.hidden = true;
+    SELECTORS.GALLERY.productImage.focus();
 }
 
 function nextLightboxImage() {
